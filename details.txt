@@ -7,5 +7,4 @@ AskPlantBot
 You will find it at t.me/AskPlantBot.
 
 Use this token to access the HTTP API:
-8444521996:AAGyrpcC8ceaUfpfRbma3fsbD4ZguNitiL8
 
