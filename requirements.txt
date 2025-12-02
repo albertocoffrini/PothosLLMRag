@@ -1,0 +1,5 @@
+openai
+python-dotenv
+python-telegram-bot
+requests
+numpy==1.26.4

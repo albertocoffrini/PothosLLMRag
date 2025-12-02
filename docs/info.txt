@@ -1,0 +1,48 @@
+1. Introduzione
+Il progetto POTHOS CNR BIO-SENSE è una collaborazione tra il Consiglio Nazionale delle Ricerche (CNR) e il Dipartimento di Biologia.
+L’obiettivo principale è sviluppare una piattaforma intelligente per lo studio delle risposte fisiologiche delle piante in ambienti domestici, scolastici e di ricerca.
+La pianta scelta per la prima fase del progetto è Epipremnum aureum, conosciuta come Pothos, per la sua adattabilità, robustezza e rapida risposta a stimoli ambientali.
+2. Obiettivi del progetto
+Monitoraggio in tempo reale dei parametri vitali:
+Umidità del terreno
+Temperatura ambiente e fogliare
+Intensità luminosa
+Variazioni di crescita attraverso micro–sensori capacitivi
+Sviluppo di un’interfaccia conversazionale (chatbot vegetale) che permetta alla pianta di “comunicare” con gli utenti usando i dati scientifici raccolti.
+Educazione ambientale nelle scuole, permettendo ai bambini di interagire con la pianta come fosse una “compagna di classe verde”.
+Ricerca biologica sul comportamento vegetale, analizzando:
+variazioni di assorbimento idrico
+risposta a stress idrico e luminoso
+correlazioni tra microflussi linfatici e condizioni ambientali
+3. Sensori e infrastruttura tecnologica
+Ogni pianta è dotata di una micro–board di acquisizione modellata sul protocollo PlantBioNet, che comprende:
+Sensore di umidità capacitivo inserito nel substrato
+Termometro digitale a risposta rapida
+Sensore di illuminanza a 4 canali per misurare anche lo spettro
+Modulo BLE + WiFi per la trasmissione dati
+Alimentazione ibrida (USB + mini-pannello fotovoltaico)
+I dati vengono inviati a un nodo gateway e poi registrati su un database InfluxDB per successive analisi.
+4. Componente conversazionale (Chat-Pothos)
+La pianta è dotata di un modello linguistico che:
+parla in italiano,
+mantiene un tono giocoso e affettuoso rivolto a bambini e studenti,
+evita informazioni troppo tecniche se non richieste,
+integra i dati reali dei sensori nella conversazione,
+usa un modulo RAG per rispondere a domande sul progetto di ricerca.
+L'obiettivo è far percepire la pianta come un essere vivente capace di raccontare se stessa, stimolando empatia e curiosità scientifica.
+5. Applicazioni previste
+5.1 A scuola
+I bambini possono:
+controllare ogni giorno come “si sente” la pianta
+imparare cosa serve a una pianta per crescere
+partecipare ad attività di laboratorio con dati reali
+5.2 Ricerca biologica
+I ricercatori possono:
+analizzare l’adattabilità del Pothos a microvariazioni ambientali
+testare sistemi innovativi di irrigazione intelligente
+studiare correlazioni tra parametri ambientali e risposte fisiologiche
+5.3 Ambienti domestici
+Gli utenti possono:
+capire meglio come curare le piante
+ricevere notifiche su acqua, luce e temperatura
+avere una presenza “verde” interattiva e simpatica in casa
